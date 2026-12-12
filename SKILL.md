@@ -1,13 +1,14 @@
 ---
 name: game-site-research
-description: Plan, evaluate, and grow game sites using the user's knowledge base. Use for 游戏站选词、攻略和 Wiki、Codes、游戏工具与倒计时、原创或授权在线小游戏、游戏盒子与聚合站、游戏站 SEO 和运营. For a requested website build, use the applicable implementation skill as well.
+description: Plan, evaluate, and grow game sites using the user's knowledge base. Use for 游戏站选词、即将发售游戏筛选、提前布局与机会评分、攻略和 Wiki、Codes、游戏工具与倒计时、原创或授权在线小游戏、游戏盒子与聚合站、游戏站 SEO 和运营. For a requested website build, use the applicable implementation skill as well.
 ---
 
-# 游戏站研究与运营
+# 游戏站研究与运营 V2.0
 
 先识别用户当前要做的决策：找游戏、验关键词、定页面、补现有站，还是复盘推广。选用下面相关步骤；用户已经给了截图或数据就直接解读。结论要落到具体游戏、关键词和页面，并注明哪些已验证、哪些仍是假设。
 
-- 用户要找词、分析一个游戏词或比较一批候选词时，按 [游戏站找词 SOP](references/keyword-sop.md) 推进。已有候选词或截图时，从对应步骤接着验证，保留前面已经取得的证据。
+- 用户要找近期新词、提前布局、筛选待发售游戏或给候选打分时，优先按[游戏新词提前布局与筛选 SOP](references/upcoming-games.md)执行。区分正式发售和试玩等事件，按证据决定页面和优先级。数据不全时不折算总分。
+- 其他情况下，用户要找词、分析一个游戏词或比较一批候选词时，按 [游戏站找词 SOP](references/keyword-sop.md) 推进。已有候选词或截图时，从对应步骤接着验证，保留前面已经取得的证据。
 - 需要补找新游戏来源、解释趋势或深入分析竞品时，读 [选词与验证](references/discovery.md)。
 - 决定做攻略、Wiki、倒计时或工具，或者规划上线、扩内容及外链时，读 [页面与运营](references/operations.md)。
 - 要让用户直接玩游戏，涉及原创、许可代码、发行平台嵌入、分类聚合、从单游戏扩展或小游戏变现时，读 [在线小游戏与聚合站](references/playable-sites.md)。
